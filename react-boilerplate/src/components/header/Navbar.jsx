@@ -2,37 +2,28 @@ import { useLayoutEffect, useRef, useState } from 'react'
 import { gsap } from 'gsap'
 import { GoArrowUpRight } from 'react-icons/go'
 import './navbar.css'
-import logo from './../../assets/Logo Kairos (1).png'
+import logo from './../../assets/Logo Kairos.png'
 
 const items = [
   {
-    label: 'About',
-    bgColor: '#1B1722',
+    label: 'Sobre',
+    bgColor: '#0026ab',
     textColor: '#fff',
-    links: [
-      { label: 'Company', ariaLabel: 'About Company' },
-      { label: 'Careers', ariaLabel: 'About Careers' }
-    ]
+
   },
   {
-    label: 'Projects',
-    bgColor: '#2F293A',
+    label: 'Projetos',
+    bgColor: '#0026ab',
     textColor: '#fff',
-    links: [
-      { label: 'Featured', ariaLabel: 'Featured Projects' },
-      { label: 'Case Studies', ariaLabel: 'Project Case Studies' }
-    ]
+
   },
   {
-    label: 'Contact',
-    bgColor: '#2F293A',
+    label: 'Contato',
+    bgColor: '#0026ab',
     textColor: '#fff',
-    links: [
-      { label: 'Email', ariaLabel: 'Email us' },
-      { label: 'Twitter', ariaLabel: 'Twitter' },
-      { label: 'LinkedIn', ariaLabel: 'LinkedIn' }
-    ]
+    
   }
+
 ]
 
 function Navbar() {
@@ -156,7 +147,7 @@ function Navbar() {
 
   return (
     <div className={`card-nav-container`}>
-      <nav ref={navRef} className={`card-nav ${isExpanded ? 'open' : ''}`} style={{ backgroundColor: '#fff' }}>
+      <nav ref={navRef} className={`card-nav ${isExpanded ? 'open' : ''}`} style={{ backgroundColor: '#efefef' }}>
         <div className="card-nav-top">
           <div
             className={`hamburger-menu ${isHamburgerOpen ? 'open' : ''}`}
@@ -184,7 +175,7 @@ function Navbar() {
           <button
             type="button"
             className="card-nav-cta-button"
-            style={{ backgroundColor: '#111', color: '#fff' }}
+            style={{ backgroundColor: '#0026ab', color: '#fff' }}
           >
             Get Started
           </button>

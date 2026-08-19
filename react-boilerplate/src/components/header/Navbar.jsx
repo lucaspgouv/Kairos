@@ -6,24 +6,29 @@ import logo from './../../assets/Logo Kairos.png'
 
 const items = [
   {
-    label: 'Sobre',
+    label: 'Menu',
     bgColor: '#0026ab',
     textColor: '#fff',
-
+    href:"#home"
   },
   {
     label: 'Projetos',
     bgColor: '#0026ab',
     textColor: '#fff',
-
+    href:"#projetos"
+  },
+  {
+    label: 'Sobre',
+    bgColor: '#0026ab',
+    textColor: '#fff',
+    href:"#sobre"
   },
   {
     label: 'Contato',
     bgColor: '#0026ab',
     textColor: '#fff',
-    
-  }
-
+    href:"#contato"
+  },
 ]
 
 function Navbar() {
@@ -175,14 +180,13 @@ function Navbar() {
           <button
             type="button"
             className="card-nav-cta-button"
-            style={{ backgroundColor: '#0026ab', color: '#fff' }}
-          >
-            Get Started
+            >
+            Contate-nos
           </button>
         </div>
 
         <div className="card-nav-content" aria-hidden={!isExpanded}>
-          {items.slice(0, 3).map((item, idx) => (
+          {items.slice(0, 4).map((item, idx) => (
             <div
               key={`${item.label}-${idx}`}
               className="nav-card"

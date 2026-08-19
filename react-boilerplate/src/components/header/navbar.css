@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'Arial', sans-serif;
+    font-family: 'hammersmith one', sans-serif;
 }
 
 .card-nav-container {
@@ -14,6 +14,7 @@
     max-width: 800px;
     z-index: 99;
     box-sizing: border-box;
+    
 }
 
 .card-nav {
@@ -26,7 +27,6 @@
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     position: relative;
     overflow: hidden;
-    will-change: height;
 }
 
 .card-nav-top {
@@ -89,8 +89,10 @@
 }
 
 .card-nav-cta-button {
-    background-color: #111;
-    color: rgb(49, 22, 22);
+    background-color: #0820a7;
+    color: rgb(255, 255, 255);
+    font-family: 'open sans', sans-serif;
+    font-weight: bold;
     border: none;
     border-radius: calc(0.75rem - 0.35rem);
     padding: 0 15px;
@@ -113,7 +115,7 @@
     top: 50px;
     padding: 10px;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     align-items: top;
     gap: 10px;
     visibility: hidden;

@@ -1,12 +1,7 @@
 import { MyButton } from './styles.js'
 
-function Button() {
-  
-  return (
-    <div>
-      <MyButton>Click me</MyButton>
-    </div>
-  )
+function Button({ children }) {
+  return <MyButton type="button">{children}</MyButton>
 }
 
 export default Button
